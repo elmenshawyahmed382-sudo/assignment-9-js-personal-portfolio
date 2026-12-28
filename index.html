@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أحمد المنشاوي | Portfolio</title>
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#about">عني</a>
+      <a href="#portfolio">الأعمال</a>
+      <a href="#experience">الخبرة</a>
+      <a href="#testimonials">التوصيات</a>
+      <a href="#contact">تواصل</a>
+      <button id="theme-btn"></button>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <p>مرحباً، أنا </p>
+    <h1>أحمد المنشاوي</h1>
+    <div class="role-badge">
+  <span class="role-icon"><i class="fa-solid fa-code"></i></span>
+  <span>طالب ذكاء اصطناعي | Frontend Developer</span>
+</div>
+    <div class="center">
+  <a class="btn" href="#portfolio">استكشف أعمالي <i class="fa-solid fa-arrow-left"></i></a>
+  <a class="btn btn-outline" href="#contact">تواصل معي <i class="fa-solid fa-paper-plane"></i></a>
+</div>
+<div class="center">
+  <span class="tech"><i class="fa-brands fa-html5" style="color:#f97316"></i> HTML</span>
+  <span class="tech"><i class="fa-brands fa-css3-alt" style="color:#3b82f6"></i> CSS</span>
+  <span class="tech"><i class="fa-brands fa-js" style="color:#eab308"></i> JavaScript</span>
+</div>
+   <div class="avatar-area">
+  <div class="ring ring-1"></div>
+  <div class="ring ring-2"></div>
+  <img class="my-photo" src="images/my-image.jpg" alt="My Image">
+  <span class="float-icon icon-1"><i class="fa-brands fa-react"></i></span>
+  <span class="float-icon icon-2"><i class="fa-brands fa-vuejs"></i></span>
+  <span class="float-icon icon-3"><i class="fa-solid fa-code"></i></span>
+  <span class="float-icon icon-4"><i class="fa-brands fa-figma"></i></span>
+</div>
+  </section>
+
+  <section id="about">
+  <h2>عنى </h2>
+  <div class="about-grid">
+    <div>
+      <h3 class="about-title">بحب أحول الأفكار <span>لواقع رقمي</span></h3>
+      <p>مطور واجهات أمامية وطالب في Route Academy.</p>
+      <p>طالب في كلية الحاسبات والمعلومات، قسم الذكاء الاصطناعي.</p>
+      <div class="box offer">
+        <h3>ما أقدمه <i class="fa-solid fa-rocket"></i></h3>
+        <ul>
+          <li>بناء صفحات ويب بـ HTML و CSS</li>
+          <li>تصميم متجاوب مع كل الشاشات</li>
+          <li>إضافة التفاعل بـ JavaScript</li>
+          <li>استخدام Bootstrap في التصميم</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="code-window" dir="ltr">
+      <div class="code-bar"><i></i><i></i><i></i><span>ahmed.js</span></div>
+<pre><b>const</b> ahmed = {
+  name: <em>"أحمد المنشاوي"</em>,
+  title: <em>"Frontend Developer"</em>,
+  location: <em>"Zagazig, Egypt"</em>,
+  skills: [<em>"HTML"</em>, <em>"CSS"</em>, <em>"JavaScript"</em>],
+  available: <b>true</b>
+};
+
+<b>export default</b> ahmed;</pre>
+    </div>
+  </div>
+</section>>
+
+ <section id="skills">
+  <h2>المهارات</h2>
+  <div class="grid">
+    <div class="box skill"><i class="fa-brands fa-html5" style="color:#f97316"></i><p>HTML</p></div>
+    <div class="box skill"><i class="fa-brands fa-css3-alt" style="color:#3b82f6"></i><p>CSS</p></div>
+    <div class="box skill"><i class="fa-brands fa-js" style="color:#eab308"></i><p>JavaScript</p></div>
+    <div class="box skill"><i class="fa-brands fa-bootstrap" style="color:#8b5cf6"></i><p>Bootstrap</p></div>
+  </div>
+</section>
+
+  <section id="portfolio">
+    <h2>معرض المشاريع</h2>
+    <div class="center">
+      <button class="tab-btn active" data-filter="all">الكل</button>
+      <button class="tab-btn" data-filter="web">مواقع الويب</button>
+      <button class="tab-btn" data-filter="app">التطبيقات</button>
+      <button class="tab-btn" data-filter="design">التصميم</button>
+    </div>
+    <div class="grid" id="projects"></div>
+  </section>
+
+  <section id="experience">
+  <h2>رحلة التعلم</h2>
+  <div class="grid">
+    <div class="box journey">
+      <i class="fa-solid fa-building-columns"></i>
+      <h3>جامعة الزقازيق الأهلية</h3>
+      <p>طالب في كلية الحاسبات والمعلومات، قسم الذكاء الاصطناعي</p>
+    </div>
+    <div class="box journey">
+      <i class="fa-solid fa-route"></i>
+      <h3>Route Academy</h3>
+      <p>كورس Front-End</p>
+    </div>
+  </div>
+</section>
+
+ <section id="testimonials">
+  <h2>آراء العملاء</h2>
+  <div class="slider">
+    <div id="track">
+      <div class="testimonial"><div class="box">
+        <div class="client"><img src="avatar/avatar-1.jpg" alt="محمد علي"><div><h3>محمد علي</h3><small>صاحب متجر</small></div></div>
+        <p class="stars">★★★★★</p>
+        <p>"الشغل مترتب والموقع شكله حلو على الموبايل."</p>
+      </div></div>
+
+      <div class="testimonial"><div class="box">
+        <div class="client"><img src="avatar/avatar-2.jpg" alt="سارة أحمد"><div><h3>سارة أحمد</h3><small>مصممة</small></div></div>
+        <p class="stars">★★★★★</p>
+        <p>"التزم بالتصميم بالظبط وسلّم في الميعاد."</p>
+      </div></div>
+
+      <div class="testimonial"><div class="box">
+        <div class="client"><img src="avatar/avatar-3.jpg" alt="عمر خالد"><div><h3>عمر خالد</h3><small>مدير مشروع</small></div></div>
+        <p class="stars">★★★★★</p>
+        <p>"فهم المطلوب بسرعة ونفذ التعديلات من غير تعقيد."</p>
+      </div></div>
+
+      <div class="testimonial"><div class="box">
+        <div class="client"><img src="avatar/avatar-4.jpg" alt="منة محمود"><div><h3>منة محمود</h3><small>صاحبة مدونة</small></div></div>
+        <p class="stars">★★★★★</p>
+        <p>"الصفحة بقت سريعة وسهلة في الاستخدام."</p>
+      </div></div>
+
+      <div class="testimonial"><div class="box">
+        <div class="client"><img src="avatar/avatar-5.jpg" alt="يوسف حسن"><div><h3>يوسف حسن</h3><small>مؤسس شركة ناشئة</small></div></div>
+        <p class="stars">★★★★★</p>
+        <p>"تجربة ممتازة، وأكيد هنشتغل مع بعض تاني."</p>
+      </div></div>
+    </div>
+  </div>
+  <div class="center">
+    <button id="prev-btn" class="arrow"><img class="ico mono" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/chevron-right.svg" alt="السابق"></button>
+    <span id="dots"></span>
+    <button id="next-btn" class="arrow"><img class="ico mono" src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/chevron-left.svg" alt="التالي"></button>
+  </div>
+</section>
+<section id="contact">
+  <h2>تواصل معي</h2>
+  <div class="box">
+    <label for="userName">الاسم</label>
+    <input id="userName" placeholder="اكتب اسمك">
+
+    <label for="userEmail">البريد الإلكتروني (Gmail)</label>
+    <input id="userEmail" type="email" placeholder="example@gmail.com">
+
+    <label for="userPhone">رقم الهاتف</label>
+    <input id="userPhone" type="tel" placeholder="01XXXXXXXXX">
+
+    <label for="projectType">نوع المشروع</label>
+    <select id="projectType">
+      <option value="">اختر نوع المشروع</option>
+      <option value="web">موقع ويب</option>
+      <option value="mobile">تطبيق موبايل</option>
+      <option value="problem-solving">Problem Solving</option>
+      <option value="script">Script</option>
+    </select>
+
+    <label for="budget">الميزانية</label>
+    <select id="budget">
+      <option value="">اختر الميزانية</option>
+      <option value="20000">20 ألف جنيه</option>
+      <option value="30000">30 ألف جنيه</option>
+      <option value="40000">40 ألف جنيه</option>
+      <option value="50000">50 ألف جنيه</option>
+      <option value="60000">60 ألف جنيه</option>
+      <option value="70000">70 ألف جنيه</option>
+      <option value="80000">80 ألف جنيه</option>
+    </select>
+
+    <label for="details">تفاصيل المشروع</label>
+    <textarea id="details" rows="5" placeholder="احكيلي تفاصيل مشروعك..."></textarea>
+
+    <button class="btn">ابعت الرسالة</button>
+  </div>
+</section>
+
+  <button id="gear-btn"></button>
+  <aside id="sidebar">
+    <button id="close-btn">✕</button>
+    <h3>الألوان</h3>
+    <button class="color-btn" data-color1="#6366f1" data-color2="#a855f7">بنفسجي</button>
+    <button class="color-btn" data-color1="#059669" data-color2="#0891b2">أخضر</button>
+    <button class="color-btn" data-color1="#ea580c" data-color2="#dc2626">برتقالي</button>
+    <h3>الخط</h3>
+    <button class="font-btn" data-font="Tajawal">Tajawal</button>
+    <button class="font-btn" data-font="Cairo">Cairo</button>
+    <button class="font-btn" data-font="Alexandria">Alexandria</button>
+  </aside>
+  <button id="top-btn"></button>
+
+  <script src="main.js"></script>
+</body>
+</html>
